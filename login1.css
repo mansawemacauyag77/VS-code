@@ -1,0 +1,212 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page background */
+body {
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Overlay (optional aesthetic) */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* Signup container */
+.signup-box {
+  background: #fff;
+  width: 430px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+}
+
+.signup-box h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.signup-box p {
+  color: #606770;
+  font-size: 15px;
+}
+
+.signup-box hr {
+  margin: 15px 0;
+  border: none;
+  border-top: 1px solid #dddfe2;
+}
+
+/* Name row */
+.name-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* TEXT INPUTS ONLY */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccd0d5;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+/* Inputs spacing */
+input[type="email"],
+input[type="password"] {
+  margin-bottom: 10px;
+}
+
+/* Labels */
+label {
+  font-size: 13px;
+  color: #606770;
+  margin: 10px 0 5px;
+  display: block;
+}
+
+/* Date & gender rows */
+.row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* Gender radio buttons */
+.gender label {
+  border: 1px solid #ccd0d5;
+  border-radius: 5px;
+  padding: 10px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.gender input[type="radio"] {
+  margin-left: 10px;
+}
+
+/* Show password checkbox */
+.show-password {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  margin: 5px 0 15px;
+}
+
+.show-password input[type="checkbox"] {
+  width: auto;
+  height: auto;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.show-password label {
+  cursor: pointer;
+  color: #1c1e21;
+}
+
+/* Terms text */
+.terms {
+  font-size: 11px;
+  color: #777;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+/* Sign Up button */
+button {
+  width: 100%;
+  background: #42b72a;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #36a420;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.left-panel {
+  max-width: 450px;
+}
+
+.left-panel h1 {
+  font-size: 42px;
+  color: #1c1e21;
+  margin-bottom: 15px;
+}
+
+.left-panel p {
+  font-size: 18px;
+  color: #606770;
+}
+
+.login-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  transition: transform 0.6s ease;
+}
+
+.layout:hover .login-wrapper {
+  transform: translateX(-60px);
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding: 12px 40px 12px 12px; /* ✔ correct */
+    box-sizing: border-box;
+}
+
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+   font-size: 16px;
+    color: #666;
+}
+
+.toggle-password:hover {
+    color: #000;
+}
